@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>讨好型 · 边界感自查与话术小样 v3</title>
+<style>
+@page{size:A4;margin:14mm 16mm 11mm 16mm}
+*{box-sizing:border-box}html,body{margin:0}
+body{color:#33291F;font-size:10.2pt;line-height:1.72;font-family:"Microsoft YaHei","PingFang SC",sans-serif;-webkit-font-smoothing:antialiased;background:#F1E7D6}
+.page{position:relative;background:#fff}
+.head{display:flex;justify-content:space-between;align-items:baseline;font-size:8.4pt;color:#A08D7B;letter-spacing:.04em;border-bottom:1px solid #E8D5C2;padding-bottom:6px;margin-bottom:18px}
+.foot{margin-top:16px;border-top:1px solid #E8D5C2;padding-top:7px;font-size:7.8pt;color:#A08D7B;line-height:1.6}
+.kicker{font-size:9pt;letter-spacing:.16em;color:#BF4B33;margin-bottom:12px}
+h1{font-size:29pt;line-height:1.3;margin:0 0 10px;letter-spacing:-.02em}h1 em{font-style:normal;color:#D9553C}
+h2{font-size:14.5pt;margin:0 0 5px}h2 em{font-style:normal;color:#D9553C}
+h3{font-size:11pt;margin:0 0 3px}
+.lead{font-size:9.8pt;color:#5C4A3B;margin:7px 0 0}.lead b{background:#FFD98E;padding:0 2px;font-weight:700}
+.box{background:#FBF3E7;border-radius:8px;padding:12px 15px;font-size:9.2pt;line-height:1.75;color:#4A3E33;margin-top:12px}.box b{color:#33291F}
+.quote{font-size:11.5pt;line-height:1.9;font-weight:700;color:#33291F;border-left:4px solid #D9553C;padding-left:14px;margin:18px 0}
+table{width:100%;border-collapse:collapse;margin-top:10px}
+th,td{border-bottom:1px solid #E8D5C2;padding:5px 5px;vertical-align:middle}
+th{font-size:8.4pt;color:#8A7A6B;font-weight:400;text-align:center}
+td.q{font-size:9.8pt;line-height:1.5}
+.num{color:#C0AC97;margin-right:5px;font-variant-numeric:tabular-nums}
+.ck{display:inline-block;width:10px;height:10px;border:1px solid #D8C3AC;border-radius:2px}
+table.sheet td{padding:12px 5px}table.sheet .ck{width:15px;height:15px}
+.group{font-size:10.8pt;font-weight:700;margin:13px 0 7px;padding-bottom:4px;border-bottom:1px solid #D9553C;color:#33291F}
+.tag{display:inline-block;font-size:7.6pt;letter-spacing:.06em;background:#FFE4DA;color:#BF4B33;padding:1px 7px;border-radius:3px;margin-bottom:2px}
+.case{font-size:9pt;color:#8A7A6B;margin:1px 0 2px}
+.say{font-size:10.1pt;line-height:1.7;font-weight:700;color:#33291F;margin:1px 0}
+.why{font-size:9pt;color:#BF4B33;margin:2px 0 8px;line-height:1.62}.why b{color:#8A3A26}
+.band-row{display:flex;gap:8px;align-items:flex-start;margin-bottom:6px}
+.band-row .r{flex:0 0 96px;font-size:8.9pt;font-weight:700;color:#D9553C}
+.band-row .t{flex:1;font-size:9.1pt;color:#4A3E33}
+.band-row .n{flex:0 0 100%;font-size:8.7pt;color:#8A7A6B;margin:0 0 8px 104px}
+.dim{margin-bottom:10px;padding-bottom:8px;border-bottom:1px dashed #E8D5C2}.dim:last-child{border-bottom:none}
+.dim .pic{font-size:8.9pt;color:#4A3E33;line-height:1.68;margin:3px 0}.dim .pic span{color:#C0AC97;margin-right:4px}
+.dim .do{font-size:9.4pt;color:#BF4B33;font-weight:700;margin-top:4px}
+.day{display:flex;gap:10px;border-bottom:1px dashed #E8D5C2;padding:6px 0;font-size:9.2pt}
+.day .d{flex:0 0 46px;font-weight:700;color:#D9553C}.day .a{flex:1}.day .w{flex:0 0 140px;color:#C0AC97;font-size:8.2pt}
+.qa{margin-bottom:7px}.qa .q{font-size:9.6pt;font-weight:700;margin-bottom:1px}.qa .a{font-size:9.1pt;color:#4A3E33;line-height:1.66}
+.cover{display:flex;flex-direction:column;justify-content:center;min-height:235mm}.cover h1{font-size:33pt}
+.cover .sub{font-size:10.5pt;color:#5C4A3B;margin-top:12px;line-height:1.9}
+.four{display:flex;gap:8px;margin-top:22px}
+.four div{flex:1;background:#FBF3E7;border-radius:8px;padding:11px 10px;font-size:8.4pt;line-height:1.6;color:#4A3E33}
+.four div b{display:block;font-size:9.2pt;color:#D9553C;margin-bottom:3px}
+.step{display:flex;gap:9px;margin-bottom:5px;font-size:9.2pt;line-height:1.68}.step .s{flex:0 0 18px;font-weight:700;color:#D9553C}
+.red{font-size:9.2pt;line-height:1.7;margin-bottom:5px}.red b{color:#BF4B33}
+@media screen{
+.page{max-width:780px;margin:20px auto;border-radius:16px;padding:34px 36px 26px;box-shadow:0 4px 28px rgba(120,90,60,.14)}
+.cover{min-height:auto;padding-top:44px;padding-bottom:44px}
+body{font-size:12.4pt;line-height:1.85}
+h1{font-size:31pt}.cover h1{font-size:34pt}h2{font-size:16pt}h3{font-size:12.4pt}
+.lead,.box,.dim .pic,.case,.why,.red,.step{font-size:11.4pt}.say{font-size:12.4pt}
+table{font-size:11.4pt}td.q{font-size:11.6pt}.group{font-size:12.4pt}
+.bar{position:fixed;right:18px;bottom:18px;z-index:9}
+.bar button{border:0;border-radius:999px;padding:13px 20px;font-size:14px;font-weight:700;color:#fff;background:#D9553C;box-shadow:0 8px 22px rgba(217,85,60,.35);cursor:pointer;font-family:inherit}
+.first{max-width:780px;margin:20px auto 0;border-radius:16px;padding:22px 26px;background:#FFF8EC;border:1px dashed #E3CDB0;font-size:13px;color:#6B5645;line-height:1.8}.first b{color:#BF4B33}
+}
+@media print{.bar,.first{display:none}body{background:#fff}.page{page-break-after:always;padding:0}.page:last-child{page-break-after:auto}
+body{font-size:11.3pt;line-height:1.86}
+h1{font-size:31pt}.cover h1{font-size:35pt}h2{font-size:16pt}h3{font-size:12pt}.kicker{font-size:9.6pt}
+.head{font-size:9pt;margin-bottom:20px}.lead{font-size:10.8pt}
+.box{font-size:10.2pt;line-height:1.82;padding:14px 17px;margin-top:14px}.quote{font-size:12.4pt}
+td.q{font-size:10.6pt}th{font-size:9pt;padding:6px 5px}
+.group{font-size:12pt;margin:15px 0 8px}.case{font-size:10pt;line-height:1.7}.say{font-size:11.2pt}.why{font-size:10pt}
+.dim .pic{font-size:10pt}.dim .do{font-size:10.6pt}.dim{margin-bottom:12px;padding-bottom:10px}
+.band-row .r{font-size:9.9pt}.band-row .t{font-size:10pt}.band-row .n{font-size:9.6pt}
+.day{font-size:10.2pt;padding:7px 0}.qa .q{font-size:10.6pt}.qa .a{font-size:10pt}
+.step{font-size:10.2pt}.red{font-size:10.2pt}.foot{font-size:8.2pt;margin-top:18px}
+}
+</style>
+</head>
+<body>
+<div class="bar"><button onclick="window.print()">保存成 PDF</button></div>
+<div class="first"><b>这是网页版资料，可以直接往下看。</b><br>想存成文件：点右下角「保存成 PDF」，或者在浏览器菜单里选「打印 / 存储为 PDF」。<br>不想弄也行，最重要的两页是 <b>P8「这活该不该我干」</b> 和 <b>P9–P10 那个完整案例</b>，先看这两页就够用。</div>
+
+<div class="page cover">
+<div class="kicker">讨好型 · 边界感　自查与话术小样 v3</div>
+<h1>你不敢拒绝的时候，<br><em>可以这么说</em></h1>
+<div class="sub">16 页 · 20 题自查 · 4 维解读 · 12 句现成话术<br>+ 1 个从头到尾的真实案例 · 7 天微练习</div>
+<div class="four">
+<div><b>① 20 题自查</b>知道自己重在哪一样，不是一个分数。</div>
+<div><b>② 三个问题</b>这活到底该不该我干，先判断再开口。</div>
+<div><b>③ 12 句话术</b>职场、亲密、家庭、陌生，带反击预案。</div>
+<div><b>④ 一个案例</b>同一件事，失败的版本和成功的版本。</div>
+</div>
+<div class="quote" style="margin-top:26px">讨好不是性格，是长期练出来的一套省事策略。<br>你省下的是麻烦，付出的是自己的位置。</div>
+<div class="box"><b>配套网页版自测：</b>手机打开链接，2 分钟出分数和四维图，结果可以截图存下来。<br>这份资料是把它拆开讲：分数为什么是这样，以及下一句话该怎么说。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议，也不能替代专业帮助。<br>虚拟内容具有可复制性，请勿二次转售。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 这 16 页怎么用</span><span>P2 / 16</span></div>
+<h2>先别改性格，<em>先改一句话</em></h2>
+<div class="lead">讨好是习惯。习惯只能用一次次的小成功来换，靠决心改不动。</div>
+<table>
+<tr><th style="text-align:left;width:56px">页码</th><th style="text-align:left">这一页是什么</th><th style="text-align:left;width:158px">什么时候看</th></tr>
+<tr><td class="q">P3–P4</td><td class="q">20 题自查表（可打印，纸上勾）</td><td class="q">今天，先做这一件</td></tr>
+<tr><td class="q">P5</td><td class="q">计分 + 五档判词 + 每档该干的事</td><td class="q">做完题马上看</td></tr>
+<tr><td class="q">P6–P7</td><td class="q">四个维度：你重在哪一样，具体长什么样</td><td class="q">看完分数再看</td></tr>
+<tr><td class="q">P8</td><td class="q">三个问题：这活该不该我干</td><td class="q">答应之前，30 秒</td></tr>
+<tr><td class="q">P9–P10</td><td class="q">一个完整案例：失败的版本 / 成功的版本</td><td class="q">今天晚上</td></tr>
+<tr><td class="q">P11</td><td class="q">职场 6 句（带「他反问时怎么接」）</td><td class="q">被为难的前一天晚上</td></tr>
+<tr><td class="q">P12</td><td class="q">亲密关系 + 家庭 6 句</td><td class="q">回家之前</td></tr>
+<tr><td class="q">P13</td><td class="q">说完「不」之后的收尾，四种情况</td><td class="q">说完之后那十分钟</td></tr>
+<tr><td class="q">P14</td><td class="q">7 天微练习表</td><td class="q">从明天开始，一天一格</td></tr>
+<tr><td class="q">P15</td><td class="q">6 个真问题</td><td class="q">卡住的时候翻</td></tr>
+<tr><td class="q">P16</td><td class="q">下一步 + 完整版说明</td><td class="q">七天做完以后</td></tr>
+</table>
+<div class="box"><b>三条使用原则</b><br>1. 一次只处理一个场景。同时改四个，一个都改不动。<br>2. 话术要改成你自己的语气。照念会僵，改两个字就顺了。<br>3. 说完不解释、不补救、不回头道歉。解释会把决定买回来。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 20 题自查（1–10）</span><span>P3 / 16</span></div>
+<h2>凭第一反应选，<em>别想「应该」，想「实际」</em></h2>
+<div class="lead">每题四选一，勾一个。没有对错，只有像不像你。</div>
+<table class="sheet">
+<tr><th style="text-align:left">题目</th><th style="width:50px">几乎<br>从不</th><th style="width:50px">偶尔</th><th style="width:50px">经常</th><th style="width:50px">几乎<br>总是</th></tr>
+<tr><td class="q"><span class="num">01</span>别人提出不合理的请求，我会先答应下来，再想怎么办</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">02</span>拒绝之前，我会在心里把说辞排练很多遍</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">03</span>我需要帮忙时，会等到实在没办法了才开口</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">04</span>拒绝之后我会反复回想，担心对方不高兴</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">05</span>别人一句「就这一次」，我就把拒绝咽回去</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">06</span>我很少当场表达不满，都是事后自己消化</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">07</span>一有冲突，我会先道歉，哪怕不是我的错</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">08</span>我怕自己情绪外露会让场面变难看</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">09</span>别人语气一变，我就会先检讨是不是自己做错了</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">10</span>我把「脾气好」当成自己的优点之一</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+</table>
+<div class="box" style="margin-top:14px"><b>前 10 题看的是「拒绝」和「冲突」：</b>你能不能说不，你敢不敢当场不高兴。<br>这十题分数高，说明你对付的不是别人，是自己那句"算了"。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 20 题自查（11–20）</span><span>P4 / 16</span></div>
+<h2>后 10 题看的是<em>「揣测」和「让渡」</em></h2>
+<table class="sheet">
+<tr><th style="text-align:left">题目</th><th style="width:50px">几乎<br>从不</th><th style="width:50px">偶尔</th><th style="width:50px">经常</th><th style="width:50px">几乎<br>总是</th></tr>
+<tr><td class="q"><span class="num">11</span>发完消息，我会反复看对方回复的语气</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">12</span>我会根据别人的表情，调整自己说话的内容</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">13</span>被否定时，我第一反应是「我果然不行」</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">14</span>我常替别人解释他的行为，怕自己误会他</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">15</span>我很难在群体里提出和大家不同的意见</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">16</span>一起吃饭时，我基本让别人点</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">17</span>我的很多付出，事后会觉得委屈但不说</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">18</span>我习惯先让所有人的需求落地，再轮到自己</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">19</span>我靠「有用」来确认自己在这个关系里的位置</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+<tr><td class="q"><span class="num">20</span>别人对我好一点，我会想着怎么还回去</td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td><td align="center"><span class="ck"></span></td></tr>
+</table>
+<div class="box" style="margin-top:14px"><b>这十题分数高，说明你在用「猜」代替「问」：</b>花在揣测上的时间，往往比沟通多十倍。<br>最省力的改法不是变勇敢，是把猜换成一句问话。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 计分与判词</span><span>P5 / 16</span></div>
+<h2>怎么算<em>你的讨好指数</em></h2>
+<div class="box"><b>计分规则：</b>几乎从不 0 分　偶尔 1 分　经常 2 分　几乎总是 3 分<br>20 题满分 60 分　→　<b>讨好指数 = 总分 ÷ 60 × 100</b></div>
+<div class="lead" style="margin-top:12px">分数只是门口，判词才是给你看的。每一档后面那句，是你这周唯一该做的事。</div>
+<div style="margin-top:10px">
+<div class="band-row"><div class="r">0–25　边界型</div><div class="t">多数场合你能守住自己，偶尔让步。你的讨好是选择，不是习惯。</div></div>
+<div class="band-row"><div class="n">该做的：挑一次「明明不想却答应了」的事，写清楚当时怕什么。</div></div>
+<div class="band-row"><div class="r">26–45　习惯性让渡</div><div class="t">不是软弱，是长期练出来的一套省事策略。省下的麻烦，代价由你自己结。</div></div>
+<div class="band-row"><div class="n">该做的：练「给顺序、不给理由」——把 P8 那三个问题用在一个具体请求上。</div></div>
+<div class="band-row"><div class="r">46–65　高讨好</div><div class="t">你的「好相处」是有代价的，而且一直是你在付。</div></div>
+<div class="band-row"><div class="n">该做的：练「当场说不，事后不补」——不解释、不道歉、不加"下次一定"。</div></div>
+<div class="band-row"><div class="r">66–80　深度讨好</div><div class="t">你的需求已经在自己的人生排序里消失了。你大概想不起上次先考虑自己是什么时候。</div></div>
+<div class="band-row"><div class="n">该做的：别急着学拒绝。先每天写一条「我今天想要什么」，写够 7 天再练话术。</div></div>
+<div class="band-row"><div class="r">81–100　讨好替代自我</div><div class="t">判断一件事好不好，你先看别人满不满意。这一档不是性格问题，是长期待在不安全的关系里的结果。</div></div>
+<div class="band-row"><div class="n">该做的：先找一个能让你说真话、不用权衡的人。一个人就够，边界从那里长出来。</div></div>
+</div>
+<div class="quote" style="margin-top:16px">分数高不代表你有问题，<br>只代表你在一套不允许你说「不」的环境里待得太久。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 四个维度（上）</span><span>P6 / 16</span></div>
+<h2>你重在哪一样，<em>只改那一样</em></h2>
+<div class="lead">四组题各 5 道（第 1–5、6–10、11–15、16–20 题），每组满分 15。哪组最高，先看哪一段。</div>
+<div class="dim" style="margin-top:10px">
+<h3>D1　拒绝与请求｜不敢说不，也不敢开口要</h3>
+<div class="pic"><span>·</span>群里 @ 你，你三秒内回"好的"，回完才开始想这件事有多麻烦</div>
+<div class="pic"><span>·</span>别人问"周末有空吗"，你先问"怎么了"——先摸清要你干什么，再决定有没有空</div>
+<div class="pic"><span>·</span>你需要人帮忙，开口前先铺垫三句"不好意思打扰你"</div>
+<div class="pic"><span>·</span>拒绝了，会主动补一句"下次一定"，怕对方记仇</div>
+<div class="pic"><span>·</span>对方说"就这一次"，你就把已经到了嘴边的"不"咽回去</div>
+<div class="case" style="margin-top:4px">你为什么这样：你怕的不是冲突，是那张"不高兴"的脸。你在心里给别人的情绪记了账，账单一律自己付。</div>
+<div class="do">先练这一句：这件事我接不了，我手上的 A 明天要交，你定先后。</div>
+</div>
+<div class="dim">
+<h3>D2　冲突与情绪｜生气要先经过批准</h3>
+<div class="pic"><span>·</span>会上被否定，你笑着说"对，是我考虑不周"，散会后才想起来该说什么</div>
+<div class="pic"><span>·</span>别人打断你，你就停了，等他说完，然后忘了自己要说什么</div>
+<div class="pic"><span>·</span>生气的时候先去洗手间，或者去楼下走一圈</div>
+<div class="pic"><span>·</span>晚上在脑子里重播白天的对话，一句一句改台词</div>
+<div class="pic"><span>·</span>别人一问"你是不是不高兴"，你立刻说"没有，我没事"</div>
+<div class="case" style="margin-top:4px">你为什么这样：你从小学到的是"情绪会让场面失控"。所以你的情绪必须延迟到没人的时候，才允许出现。</div>
+<div class="do">先练这一句：这个我不太舒服，我们换个说法。</div>
+</div>
+<div class="box" style="margin-top:4px"><b>这两组是一对：</b>D1 是你不敢对别人说不，D2 是你不敢让自己有情绪。<br>先练 D1——能对外说不的人，往往也就不需要事后消化了。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 四个维度（下）</span><span>P7 / 16</span></div>
+<h2>剩下两组，<em>是前两组的后台</em></h2>
+<div class="dim" style="margin-top:10px">
+<h3>D3　评价与揣测｜别人一句话能困住你三天</h3>
+<div class="pic"><span>·</span>消息发出去，反复看"已读"，看他什么时候回、回得多长</div>
+<div class="pic"><span>·</span>对方只回一个"嗯"，你能想一晚上：他是不是生气了</div>
+<div class="pic"><span>·</span>领导说"你自己想"，你能猜出三种意思，并按最坏那种行动</div>
+<div class="pic"><span>·</span>你会替对方找理由："他可能是累了""他最近压力大"</div>
+<div class="pic"><span>·</span>别人夸你，你第一反应是"他是不是有事要我帮忙"</div>
+<div class="case" style="margin-top:4px">你为什么这样：你在用"猜"代替"问"。因为猜不用承担被拒绝的风险，问要。但猜出来的结论九成是错的，你却按错的结论行动。</div>
+<div class="do">先练这一句：你刚才那句话，是不高兴吗？</div>
+</div>
+<div class="dim">
+<h3>D4　自我让渡｜用付出换位置</h3>
+<div class="pic"><span>·</span>一起吃饭永远让别人点，问你想吃什么，你说"我都行"</div>
+<div class="pic"><span>·</span>加班从不提加班费，也不好意思提调休</div>
+<div class="pic"><span>·</span>你会主动多做一点，怕被说"不好合作"</div>
+<div class="pic"><span>·</span>关系里你记得所有人的口味和忌口，没人记得你的</div>
+<div class="pic"><span>·</span>你最怕的不是累，是"没我什么事了"</div>
+<div class="case" style="margin-top:4px">你为什么这样：你不是想讨好，是怕自己没用。你用"有用"确认自己在这段关系里还有位置，所以停不下来。</div>
+<div class="do">先练这一句：这件事我不帮了，但我不生你的气。</div>
+</div>
+<div class="box"><b>只挑最高那一组练七天。</b>四组一起改，一组都改不动。第七天重新测一次，看那一组有没有降下来——<br>通常降得最快的是 D1，最慢的是 D4。因为 D4 动的不是话，是你对自己价值的判断。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 答应之前先问三个问题</span><span>P8 / 16</span></div>
+<h2>别急着回「好的」，<em>先问自己三句</em></h2>
+<div class="lead">讨好型的人不是不会拒绝，是<b>根本没判断就答应了</b>。判断只要 30 秒，可惜那 30 秒通常被"好的"占掉了。</div>
+<div class="group">问题一　这件事本来归谁？</div>
+<div class="lead">他能不能自己做？如果能，只是不想做，那这不是请求，是转移。</div>
+<div class="case">注意：帮"做不了的人"是帮忙，帮"不想做的人"是替班。替班会变成长期岗位。</div>
+<div class="group">问题二　我答应之后，要让出去的是什么？</div>
+<div class="lead">不是"时间"，要具体：是周六陪妈妈的两小时，是今晚的睡眠，是你已经排好的那件事。</div>
+<div class="case">说不出具体代价，就等于代价为零——对方会按"零成本"来用你。</div>
+<div class="group">问题三　我是想帮他，还是怕他不高兴？</div>
+<div class="lead">想帮：做完你会踏实。怕他不高兴：做完你会委屈，而且会记很久。</div>
+<div class="case">委屈是判断失误的信号，不是"我人好"的证据。</div>
+<div class="box" style="margin-top:10px"><b>四个"假请求"——这些话不是请求，是压力</b><br><b>「就这一次」</b>　通常不是最后一次。真的一次性请求，不需要强调"就这一次"。<br><b>「你最靠谱 / 只有你懂」</b>　在给你戴帽子。帽子戴上，你就不好意思摘。<br><b>「顺手弄一下」</b>　顺手的事，他自己两分钟就能做。他要的不是结果，是你的时间。<br><b>「大家都这样 / 都这么久了」</b>　用群体压个人。群体不需要你答应，只有他需要。</div>
+<div class="box"><b>三个红灯，亮一个就先别答</b><br>1. 他说不清要什么、什么时候要 → 先问清楚，问清楚之后一半的请求会自己消失。<br>2. 你答应完第一反应是"完了" → 那是身体在替你判断，比脑子快。<br>3. 这事他明明也能做 → 那是他的事，不是你们的事。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>完整案例（一）· 失败的版本</span><span>P9 / 16</span></div>
+<h2>周五 18:07，<em>那条消息</em></h2>
+<div class="box" style="background:#F6EEE4"><b>18:07　主管在企业微信 @ 你：</b>「这个方案下周一要用，其他人不熟这块，你今晚先弄出来。」</div>
+<div class="lead" style="margin-top:10px">你看到消息的第一反应：心跳快了一下，手指已经打出「好的」两个字。</div>
+<div class="case">但你最后发出去的是：<b style="color:#BF4B33">「我尽量吧，我看看时间。」</b></div>
+<div class="group">接下来发生的六件事</div>
+<div class="step"><div class="s">1</div><div>18:30　你把已经排好的事全推了，跟朋友说"临时有事"。</div></div>
+<div class="step"><div class="s">2</div><div>20:00　开始做。发现资料不全，你不好意思问，自己查了两个小时。</div></div>
+<div class="step"><div class="s">3</div><div>01:40　做完，发过去，配一句"时间有点紧，先这样"。</div></div>
+<div class="step"><div class="s">4</div><div>周六　原本陪妈妈，改成"下次吧，这周太累了"。</div></div>
+<div class="step"><div class="s">5</div><div>周一会上　主管说：「这个数据不太对，回头改一下。」</div></div>
+<div class="step"><div class="s">6</div><div>你算了一下：这本该是三天的事，你用七个小时做完了，还被说了一顿。</div></div>
+<div class="group">三个错，都不是"你不够努力"</div>
+<div class="case"><b>错一：回了"尽量"。</b>"尽量"在对方听来等于"答应了"，但责任全在你——做不好是因为你"没尽量"。</div>
+<div class="case"><b>错二：没说手上有什么。</b>他不知道你有代价，所以在他眼里，这只是"顺手的事"，做不好就是能力问题。</div>
+<div class="case"><b>错三：没说这是压缩时间做的。</b>你用 7 小时交出的东西，被默认成"你的正常水平"。</div>
+<div class="box"><b>今晚就能改的一句：</b>把「我尽量吧」换成「我可以接，但手上的 A 明天要交，今晚做不了这个。你定先后。」<br>这两句的差别：前一句把责任留给你，后一句把选择留给他。</div>
+<div class="quote" style="margin-top:14px">这一晚你失去的不是七个小时，<br>是"我的时间有价格"这件事，在对方心里被彻底取消了。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>完整案例（二）· 同一件事，第二次</span><span>P10 / 16</span></div>
+<h2>换一句话，<em>结果完全不同</em></h2>
+<div class="lead">一个月后，同样的时间、同样的消息。这次她先在心里过了 P8 的三个问题：这活本来归他安排；代价是周六那两小时；她是怕他不高兴，不是想帮。</div>
+<div class="say" style="margin-top:10px;border-left:4px solid #D9553C;padding-left:12px">「这个我可以接。但我手上 A 明天要交，今晚做不了这个。<br>要么 A 往后挪一天，要么这个周二给您。」</div>
+<div class="group">对方的三种反应，三种接法</div>
+<div class="case"><b>反应 ①（最常见）「那 A 先吧，这个周二。」</b></div>
+<div class="say">你： 「好，周二上午给您。」　——然后什么都不用做，这件事就结束了。</div>
+<div class="why">对方要的是"有人做"，不是"你今晚做"。你给了他选择，他自然会选成本低的那个。</div>
+<div class="case"><b>反应 ②（施压）「其他人都不熟，你就辛苦一下。」</b></div>
+<div class="say">你： 「我可以今晚弄，那 A 就得往后挪一天，可以吗？」</div>
+<div class="why">把"辛苦"翻译成"排期"。<b>你可以辛苦，但不能白辛苦</b>——让他亲口认下这个代价，这句话就是你的凭据。</div>
+<div class="case"><b>反应 ③（带情绪）「行吧，那我自己弄。」</b></div>
+<div class="say">你： 「那我明天上午把 A 交给您。」</div>
+<div class="why">不追、不解释、不道歉。<b>他说"我自己弄"的时候，八成还是会丢回给你</b>——所以下一句必须是交付，不是安抚。第二天把 A 交漂亮，这件事就翻篇了。</div>
+<div class="box"><b>一句话总结：</b>你拒绝的不是这件事，是"这件事不用排期"。<br>只要给了顺序和选项，你其实什么活都没少干，但你的时间第一次有了价格。</div>
+<div class="box"><b>三种反应的共同点：</b>你一次都没有在"解释自己"。<br>解释是把裁判权交出去——你说得再多，判的还是他。给选项是把决定权留一半在自己手上。</div>
+<div class="quote" style="margin-top:12px">第一次说出口的时候，手心会是汗的。<br>但对方大概率只回一句「行，那我自己弄」。然后就结束了。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 职场 6 句（带反击预案）</span><span>P11 / 16</span></div>
+<h2>不解释「我很忙」，<em>只给「排队顺序」</em></h2>
+<div class="lead">忙是理由，理由能被人情推翻；顺序是事实，事实推不翻。</div>
+<div class="group">① 领导临时加活</div>
+<div class="case">他说：这个你先弄一下，明天要。</div>
+<div class="say">「这个我可以接，但手上的 A 是明天要交的。您看是我把 A 往后挪，还是这个放到后天？」</div>
+<div class="why"><b>他反问「A 不能晚一天吗」</b> → 「可以，那我明天先给这个，A 改周三。您确认一下我就这么排。」把决定还给他。</div>
+<div class="group">② 同事甩锅</div>
+<div class="case">他说：这块之前是你跟的。</div>
+<div class="say">「这部分我没参与，手上没有原始信息。你先把来龙去脉发我，我看看能补哪一块。」</div>
+<div class="why"><b>他反问「你怎么会不知道」</b> → 「我只负责 X，Y 这块没经我手。你把记录发我，我照着看。」不辩护，只要材料。</div>
+<div class="group">③ 同事推活「顺手弄一下」</div>
+<div class="case">他说：你顺手帮我弄一下呗。</div>
+<div class="say">「我今天排满了。你这个要今天出，得找 X；不着急的话我明天上午给你。」</div>
+<div class="why"><b>他反问「就十分钟的事」</b> → 「十分钟的事你自己弄更快。我这边一打断，A 就得顺延。」</div>
+<div class="group">④ 要求今晚加班</div>
+<div class="case">他说：今晚辛苦一下，一起弄完。</div>
+<div class="say">「今晚我加不了。如果必须今晚出，我们现在就把它拆开，看哪一部分能先给。」</div>
+<div class="why">拆解比拒绝更有效。你拒绝的是"整晚"，不是"这件事"。</div>
+<div class="group">⑤ 让你替他兜底 / 背锅</div>
+<div class="case">他说：先按我说的来，出事我担着。</div>
+<div class="say">「这个我按你说的做可以，但我要留一句：这部分是你定的，我记在会议记录里。」</div>
+<div class="why"><b>口头担保不算数。</b>「我担着」是最不值钱的一句话——写进记录里，它才有重量。</div>
+<div class="group">⑥ 当众否定你（「这个想法不太成熟」）</div>
+<div class="case">他说：这个想法不太成熟吧。</div>
+<div class="say">「具体哪一块不成熟？我按这个改。」</div>
+<div class="why">把评价换成问题。<b>他要么说清楚，要么当场收回去</b>——而"不成熟"三个字，最怕被追问细节。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 亲密关系与家庭 6 句</span><span>P12 / 16</span></div>
+<h2>给替代方案，<em>不给自己的时间</em></h2>
+<div class="group">⑦ 被冷处理</div>
+<div class="case">他说：随便你。/ 没什么好说的。</div>
+<div class="say">「你现在不想说，我可以等。但我不想猜。你什么时候想说，告诉我一声。」</div>
+<div class="why">不追、不哄、不认错。<b>「我不想猜」这四个字，比追问一百句有用。</b></div>
+<div class="group">⑧ 被越界要求（查手机、查行踪）</div>
+<div class="case">他说：手机给我看一下。</div>
+<div class="say">「这个我不太舒服。不是有事情瞒着你，是这件事本身让我不舒服。我们换个方式聊。」</div>
+<div class="why">先否定"我有事瞒你"这个前提，再拒绝行为。顺序反了，就变成心虚。</div>
+<div class="group">⑨ 被家里安排（相亲、聚会、走亲戚）</div>
+<div class="case">他们说：都给你安排好了，你去就行。</div>
+<div class="say">「我知道你们是为我好。这次我不去，不是跟你们对着干，是我自己还没准备好。」</div>
+<div class="why">先接住"为你好"，再说"我不去"。不接这句，你就得先在"不知好歹"上辩护半小时。</div>
+<div class="group">⑩ 被「你最懂事」压</div>
+<div class="case">他们说：家里就你最懂事。</div>
+<div class="say">「我懂事，不代表我什么都行。这件事我做不到，你们别拿这句话压我。」</div>
+<div class="why"><b>「懂事」是一种奖励，奖励的作用是让你继续让。</b>收下它，你就欠了一笔。</div>
+<div class="group">⑪ 被借钱 / 借车 / 借住</div>
+<div class="case">他说：就借几天，你还信不过我吗。</div>
+<div class="say">「这个我不借，跟信不信你没关系，是我自己的规矩。」</div>
+<div class="why">把"信不信"换成"规矩"。规矩不用讲道理，也不用看关系深浅。</div>
+<div class="group">⑫ 父母情绪绑架（「我白养你了」）</div>
+<div class="case">他们说：我白养你了 / 你现在翅膀硬了。</div>
+<div class="say">「你说的我听见了。这件事我做不到，但我不恨你们。」</div>
+<div class="why">最难的一句，也是最有效的一句。<b>接住情绪，不接指控</b>，说完就可以不说了。</div>
+<div class="box"><b>不想给理由时，只用这三句：</b>「这个我不方便。」「我这次不行，下次再说。」「我考虑一下，晚点回你。」<br>为什么有用：它们不含理由。有理由，对方就能逐条反驳；没理由，对方只能接受。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 拒绝之后怎么收尾</span><span>P13 / 16</span></div>
+<h2>你说完「不」，<em>事情才刚开始</em></h2>
+<div class="lead">大部分人的失败不在拒绝那一下，在拒绝之后的十分钟里又把自己让回去了。</div>
+<div class="group">情况一　对方追问「为什么」</div>
+<div class="say">「就是不方便，没有别的原因。」</div>
+<div class="case">不要列理由。列一条，他会驳一条，最后你自己都不好意思。</div>
+<div class="group">情况二　对方明显不高兴</div>
+<div class="say">「我知道你不高兴。这件事我还是做不了，但我不想因为这件事跟你生分。」</div>
+<div class="case">接住他的情绪，不接他的要求。这两件事可以分开。</div>
+<div class="group">情况三　你自己事后反悔、想补救</div>
+<div class="say">（对自己说）「我反悔，是因为我不习惯让人失望，不是因为我做错了。」</div>
+<div class="case">这种不适感通常 24 小时内会退。退之前别发消息，别道歉，别加一句「下次一定」。</div>
+<div class="group">情况四　对方搬出关系来压你</div>
+<div class="say">「我们关系好不好，不该由这一件事决定。」</div>
+<div class="case">关系不是交易。用关系换一次让步，换完关系更轻，不会更重。</div>
+<div class="box"><b>一个自查：</b>说完"不"之后的十分钟里，你有没有做过这三件事之一——解释、道歉、加条件（"下次一定"）。<br>做过任何一件，这次拒绝就等于没发生。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 7 天微练习</span><span>P14 / 16</span></div>
+<h2>一天一件事，<em>不用改性格</em></h2>
+<div class="lead">每天只做一件小事，做完在右边写一行。七天之后回头看，你会发现自己其实能做到。</div>
+<div style="margin-top:10px">
+<div class="day"><div class="d">第 1 天</div><div class="a">在一件极小的事上说「不」。别人递烟、递酒、递零食，说「不用了，谢谢」。</div><div class="w">写：我说了什么</div></div>
+<div class="day"><div class="d">第 2 天</div><div class="a">点一次自己想吃的东西，不先说「我都行」。</div><div class="w">写：我想吃的是什么</div></div>
+<div class="day"><div class="d">第 3 天</div><div class="a">别人问你「可以吗」，先停三秒，再说。三秒里只问自己一句：我想不想。</div><div class="w">写：那三秒我在想什么</div></div>
+<div class="day"><div class="d">第 4 天</div><div class="a">拒绝一次不需要解释的请求，只说「这次不行」。</div><div class="w">写：我本来想怎么解释</div></div>
+<div class="day"><div class="d">第 5 天</div><div class="a">当场说一句「这个我不太舒服」，说完不补充理由。</div><div class="w">写：对方的反应</div></div>
+<div class="day"><div class="d">第 6 天</div><div class="a">有一件事你不想做却一直拖着，今天直接回掉，不留「下次再说」。</div><div class="w">写：我拖了多久</div></div>
+<div class="day"><div class="d">第 7 天</div><div class="a">重做一次 20 题，对比第 1 天的分数，看最高那一组变了没有。</div><div class="w">写：指数从___到___</div></div>
+</div>
+<div class="box" style="margin-top:12px"><b>没做到也算完成。</b>记下"当时我怕什么"比做到更有用——那才是你要处理的东西，不是那句台词。</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 6 个真问题</span><span>P15 / 16</span></div>
+<h2>你大概率会问<em>这 6 个</em></h2>
+<div style="margin-top:10px">
+<div class="qa"><div class="q">1. 我说了不，对方真的生气了怎么办？</div><div class="a">先分清：他是生气，还是在用生气让你退回去。前者你接住情绪就行（P13 情况二），后者你只要不退，它自己会停。</div></div>
+<div class="qa"><div class="q">2. 拒绝完会内疚一整天，正常吗？</div><div class="a">正常，这是"戒断反应"。你以前靠"答应"换安全感，现在停了这个动作，身体会报警。一般 24 小时内会退。别在这 24 小时里发消息补救。</div></div>
+<div class="qa"><div class="q">3. 拒绝别人，会不会显得自私？</div><div class="a">自私是只考虑自己，你是反过来：只考虑别人。练边界不是变成自私，是把自己也放回考虑范围里。</div></div>
+<div class="qa"><div class="q">4. 领导/长辈就是压我，讲道理讲不过怎么办？</div><div class="a">别讲道理，讲排期和规矩。道理是辩论，辩论你必输（你不敢赢）；排期是事实陈述，没有输赢。</div></div>
+<div class="qa"><div class="q">5. 这种状态能改吗？要多久？</div><div class="a">能改的是具体行为，不是你这个人。第一句"不"通常七天之内就能说出口，稳定的改变大概一到三个月，取决于练习频率，不取决于决心。</div></div>
+<div class="qa"><div class="q">6. 这份资料能替代心理咨询吗？</div><div class="a"><b>不能。</b>它是自查和话术模板，帮你把话说出口。如果你长期睡不好、吃不下、觉得活着没意思，请去找医生或专业机构——这不是一句免责声明，是真的建议。</div></div>
+</div>
+<div class="foot">陈意行 · 边界感笔记　｜　本资料为自我觉察与沟通模板，不构成医疗建议，也不能替代专业帮助。</div>
+</div>
+
+<div class="page">
+<div class="head"><span>讨好型 · 下一步</span><span>P16 / 16</span></div>
+<h2>七天之后，<em>你可以往哪走</em></h2>
+<div class="group">这份小样覆盖了什么</div>
+<div class="lead">20 题自查、4 个维度、3 个判断问题、12 句高频话术（带反击预案）、1 个完整案例、4 种收尾、7 天练习。<br>够你把"说不"这件事第一次说出口。</div>
+<div class="group">它没覆盖什么</div>
+<div class="lead">12 个场景 × 5 句的分支话术（共 60 句）、职场甩锅与背锅的完整应对流程、亲密关系里的翻旧账与长期冷处理、家庭长期拉扯的边界方案、21 天打卡表。<br>这些在完整版里。</div>
+<div class="box" style="margin-top:12px"><b>完整版《边界感话术模板》包含：</b><br>① 12 个场景 × 5 句话术（60 句，按场景分好，抄一句就能用）<br>② 每个场景的三种对方反应 + 三种接法<br>③ 拒绝之后的收尾手册（追问 / 不高兴 / 你自己反悔 / 搬关系压你）<br>④ 21 天练习表（A4 可打印，一天一格）<br><br>在小红书店铺搜「<b>边界感话术模板</b>」，或私信我。</div>
+<div class="quote" style="margin-top:16px">你要改的不是性格，是下一句话。<br>下一句话说出口了，后面的话就都好说了。</div>
+<div class="foot">陈意行 · 边界感笔记<br>本资料为自我觉察与沟通模板，不构成医疗建议，也不能替代专业帮助。<br>虚拟内容具有可复制性，请勿二次转售。内容为原创整理，侵权必究。</div>
+</div>
+</body>
+</html>
